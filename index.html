@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background-color: #00000000; /* Modification : Fond de la page en blanc */
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+
+        .faq-container {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #014091;
+        }
+
+        details {
+            background: #f5f5f5; /* Modification : Blocs de questions en gris clair */
+            margin-bottom: 10px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05); /* Ombre adoucie pour le fond blanc */
+            overflow: hidden;
+        }
+
+        summary {
+            padding: 18px 20px;
+            font-weight: 600;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #014091;
+            transition: background-color 0.2s;
+        }
+
+        summary:hover {
+            background-color: #DADADA; /* Modification : Effet de survol légèrement plus sombre que le gris de base */
+        }
+
+        summary::after {
+            content: "+";
+            font-size: 1.4em;
+            font-weight: 300;
+            color: #666;
+            transition: transform 0.3s;
+        }
+
+        details[open] summary::after {
+            content: "−";
+        }
+
+        summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .answer {
+            padding: 0 20px 20px 20px;
+            color: #444; /* Légèrement assombri pour une meilleure lisibilité sur le fond gris */
+            border-top: 1px solid #e0e0e0; /* Modification : Ligne de séparation adaptée au fond gris */
+            animation: fadeIn 0.3s ease;
+        }
+
+        .answer p {
+            margin-top: 15px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="faq-container">
+        <!--Foire aux questions-->
+
+        <details>
+            <summary>Pourquoi prendre du Bactecal® D ?</summary>
+            <div class="answer">
+                <p>Bactecal® D optimise le fonctionnement normal de votre système immunitaire*. Grâce à sa composition naturelle et innovante, il vous aide à développer vos défenses naturelles au quotidien.
+                <br><i>* La vitamine D contribue au fonctionnement normal du système immunitaire</i></p>
+            </div>
+        </details>
+
+        <details>
+            <summary>Qui peut prendre du Bactecal® D ?</summary>
+            <div class="answer">
+                <p>Bactecal® D répond à des normes de qualité strictes, garantissant une composition adaptée à tous. Tous nos produits font l'objet d’études scientifiques, en collaboration avec des universités et des centres de recherche internationaux. </p>
+            </div>
+        </details>
+
+        <details>
+            <summary>Combien de gélules de Bactecal® D peut-on prendre ?</summary>
+            <div class="answer">
+                <p>Le complément naturel Bactecal® D peut être pris à raison de 1 à 3 gélules par jour pour un adulte, et 1 gélule par jour pour un enfant.</p>
+            </div>
+        </details>
+
+        <details>
+            <summary>Comment prendre Bactecal® D ?</summary>
+            <div class="answer">
+                <p>Il est conseillé de prendre Bactecal® D avec un grand verre d’eau. Ne prenez pas Bactecal® D avec des boissons ou des repas chauds.</p>
+            </div>
+        </details>
+
+        <details>
+            <summary>En quoi Bactecal® D se distingue de Bactecal® PLUS ?</summary>
+            <div class="answer">
+                <p>Grâce à sa composition naturelle et innovante à base de 18 milliards probiotiques et de vitamine D, Bactecal® D contribue au bon fonctionnement
+                de votre système immunitaire*.
+                <br>Bactecal® PLUS est un complément alimentaire naturel, à base de 30 milliards de probiotiques et de vitamines, spécialement développé pour optimiser
+                la fonction intestinale** au quotidien. Sans lactose ni gluten, il convient aussi aux femmes enceintes ou allaitantes.
+                <br><i>* La vitamine D contribue au fonctionnement normal du système immunitaire.
+                    <br>**La vitamine A contribue au maintien de muqueuses normales telle que celle de l’intestin.</i>
+
+</p>
+            </div>
+        </details>
+        <details>
+            <summary>Bactecal® D contient-il des allergènes ?</summary>
+            <div class="answer">
+                <p>Bactecal® D est sans lactose, sans gluten, ni soja.</p>
+            </div>
+        </details>
+        <details>
+            <summary>Bactecal® D est-il conseillé aux femmes enceintes et/ou allaitantes ?</summary>
+            <div class="answer">
+                <p>Bactecal® D s’adapte aux besoins des femmes enceintes ou allaitantes.</p>
+            </div>
+        </details>
+        <details>
+            <summary>Comment faire si on a du mal à avaler une gélule de Bactecal® D ?</summary>
+            <div class="answer">
+                <p>Il est possible d’ouvrir la gélule de Bactecal® D et de mélanger la poudre à de l’eau ou un aliment. Évitez des aliments ou boissons chaudes.
+                Pour les personnes rencontrant des difficultés à avaler des gélules et les enfants, Bactecal® D est également disponible en version liquide sous le nom
+                de Bactecal® D Liquid Kids, en formats 20 ml et 60 ml.</p>
+            </div>
+        </details>
+    </div>
+</body>
+</html>
